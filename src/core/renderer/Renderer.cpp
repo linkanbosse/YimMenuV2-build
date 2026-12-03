@@ -49,9 +49,9 @@ namespace
                                       button(XINPUT_GAMEPAD_RIGHT_SHOULDER);
         if (menuComboPressed && !previousMenuCombo)
         {
-            GUI::Toggle();
-            GUI::ToggleMouse();
-        }
+			YimMenu::GUI::Toggle();
+YimMenu::GUI::ToggleMouse();
+		}
         previousMenuCombo = menuComboPressed;
 
         const bool yPressed = button(XINPUT_GAMEPAD_Y);
@@ -64,7 +64,7 @@ namespace
         io.AddKeyEvent(ImGuiKey_GamepadFaceDown, button(XINPUT_GAMEPAD_A));
         io.AddKeyEvent(ImGuiKey_GamepadFaceRight, button(XINPUT_GAMEPAD_B));
         io.AddKeyEvent(ImGuiKey_GamepadFaceLeft, button(XINPUT_GAMEPAD_X));
-        io.AddKeyEvent(ImGuiKey_GamepadFaceUp, yPressed && GUI::IsOpen());
+        io.AddKeyEvent(ImGuiKey_GamepadFaceUp, yPressed && YimMenu::GUI::IsOpen());
         io.AddKeyEvent(ImGuiKey_GamepadBack, backPressed);
         io.AddKeyEvent(ImGuiKey_GamepadL1, button(XINPUT_GAMEPAD_LEFT_SHOULDER));
         io.AddKeyEvent(ImGuiKey_GamepadR1, button(XINPUT_GAMEPAD_RIGHT_SHOULDER));
